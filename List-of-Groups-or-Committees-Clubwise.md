@@ -1,7 +1,7 @@
-Lots of different structures are there as per choice by Club Members. But these are my personal suggestions. 
+Lots of different structures are there as per choice of Club Members. 
+These are my personal suggestions. 
 
 ### When: At time of organizing event
-### 
 
 ## 1. Club Lead [Becomes Club Captain after Official Training by Mozilla]
 ### Previous Work:
@@ -116,13 +116,14 @@ Lots of different structures are there as per choice by Club Members. But these 
 ### Previous Work:
 * Developed something they love and they hate.
 * Best if that program runs without any error.
-* .
+* Having passion to learn a language.
 * Co-ordinated with other members for successful conclusion.
 
 ### Role: 
-1. Show Mozilla Contents in the form of understandable manner.
-2. Technical Marketing(if interested)
-3. Taking charge/responsibility of Event by self and motivate others.
+1. Code for Contribution as well as teaching.
+2. Its OK if not interested in teaching. So he/she can pass his/her code to Web Teachers.
+3. Develop small applications as part of Mozilla Club.
+4. Become independent contributor in Open Source.
 
 ### Level: 
 * BTech, TY, SY, FY
@@ -135,3 +136,17 @@ Lots of different structures are there as per choice by Club Members. But these 
 
 
 ## 6. Developer Relational Lead
+### Previous Work:
+* Understand what is language and its use.
+* Work with student who codes previously
+* Co-ordinated with other members for successful conclusion.
+
+### Role: 
+1. Map Resource person with interest of audience or club members.
+
+### Level: 
+* BTech, TY.
+
+### Positions:
+* BTech - 1
+* TY - 1
