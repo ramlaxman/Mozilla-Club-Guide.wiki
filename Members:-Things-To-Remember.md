@@ -25,7 +25,7 @@
 3. Click on All categories.
 4. Click on All initiatives.
 
-## Web Teach: (Prathmesh Chavan, Siddharth Rao)
+## Web Teach (Prathmesh Chavan, Siddharth Rao):
 _Beginner Level:_
 - https://goggles.mozilla.org/
 - https://webmaker.org/#/?_k=5c32fw
@@ -34,7 +34,7 @@ _Intermediate Level:_
 - https://developer.mozilla.org/en-US/docs/Learn
 - https://learning.mozilla.org/en-US [Must read before conducting events of Web based Coding]
 
-## Web Development:(Prasad seth)
+## Web Development (Prasad seth):
 - https://www.youtube.com/playlist?list=PLdIyyZgtQZ7CJR5XFB5xvZH0oaBIT_gTD
 
 Sign Up:
