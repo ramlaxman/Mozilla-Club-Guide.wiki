@@ -9,11 +9,17 @@
 
 ## Club Lead (Rishita bansal, Diwanshi Pandey, Priyanka Nag):
 - Learn about WOMOZ.
+- Here are some resources will be useful for Club lead.
+  - [Mozilla Campus](https://campus.mozilla.community/get-started/)
+  - If training is currently unavailable, use this: [Training Docs](https://drive.google.com/drive/u/0/folders/0B84D7PhWR2flWnYxOFJkZ0ZVdk0)
+  - [Event Guide](https://activate.mozilla.community/eventguide/)
+  - [Budget & Swag Requests](https://activate.mozilla.community/faq/)
 - These three websites are enough for information about Mozilla Clubs and events:
   - https://campus.mozilla.community/
   - https://activate.mozilla.community/
   - https://learning.mozilla.org/en-US/opportunities
 
+For event ideas:
 1. Go to https://reps.mozilla.org/events/#/period/all/category/
 2. Click on Hammer and spanners icon.
 3. Click on All categories.
