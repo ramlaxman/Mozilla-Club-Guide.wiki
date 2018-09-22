@@ -5,6 +5,7 @@ These are my personal suggestions.
 
 ## 1. Club Lead [Becomes Club Captain after Official Training by Mozilla]
 ### Previous Work:
+Read this: [Responsibilities](https://docs.google.com/document/d/1JE6966a8yc0CBh3Xa9Ce7McKZkxkHvdZg01o5mxUORU/pub)
 * Good if organized events for other club or groups.
 * Organized events in college.
 * Co-ordinated with other members either from club or intercollegiate events.
